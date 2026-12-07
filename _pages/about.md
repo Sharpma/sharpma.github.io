@@ -31,8 +31,9 @@ I am a Ph.D. student at Zhejiang University, advised by Prof. [Wenyu Zhou](https
   
   Shenzhen, *SUSTech*, 2024 [[Link](https://kc.sustech.edu.cn/handle/2SGJ60CL/778739?mode=full&submit_simple=Show+full+item+record)]
 
-# 📜 Publications 
--  I'm working hard...🧑‍💻🧑‍💻🧑‍💻
+# 📜 Publications
+
+- Multi-Factor Asset Pricing via Model-Averaging [[Link](https://www.jianguoyun.com/p/DbF1rJUQ0KLMDRjXyaQGIAA)], with [Moyu Liao](https://liaomoyu.weebly.com/) and [Wenyu Zhou](https://person.zju.edu.cn/wenyuzhou). Forthcoming in ***Journal of Financial Econometrics***. [[pdf]](/paper/Modeling_Averaging_Multi_Factor_Models.pdf)
 
 # 📝 Working Papers
 
@@ -41,9 +42,6 @@ I am a Ph.D. student at Zhejiang University, advised by Prof. [Wenyu Zhou](https
 
 - Nonlinear IPCA with Instrument Selection, with [Qiuhua Xu](https://jinrong.swufe.edu.cn/info/2039/23537.htm) and Qi Zhang 
 
-
-- Multi-Factor Asset Pricing via Model-Averaging [[Link](https://www.jianguoyun.com/p/DbF1rJUQ0KLMDRjXyaQGIAA)], with [Moyu Liao](https://liaomoyu.weebly.com/) and [Wenyu Zhou](https://person.zju.edu.cn/wenyuzhou). Revise and Resubmit at ***Journal of Financial Econometrics***. [[pdf]](/paper/Modeling_Averaging_Multi_Factor_Models.pdf)
-  
 
 - The Performance of Quantitative Hedge Funds in China, with Wenli Huang, Yian Wang and [Wenyu Zhou](https://person.zju.edu.cn/wenyuzhou). Revise and Resubmit at ***Journal of Empirical Finance***.
 
