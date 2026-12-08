@@ -40,6 +40,9 @@ I am a Ph.D. student at Zhejiang University, advised by Prof. [Wenyu Zhou](https
 - Benign Overfitting in Conditional Factor Models, with Qiuhua Xu and Wenyu Zhou. Under Review at ***Journal of Econometrics***.
 
 
+- Relevance-Based Forecasting with Partial-Sample Regression, with [Moyu Liao](https://liaomoyu.weebly.com/) and [Wenyu Zhou](https://person.zju.edu.cn/wenyuzhou).
+
+
 - Nonlinear IPCA with Instrument Selection, with [Qiuhua Xu](https://jinrong.swufe.edu.cn/info/2039/23537.htm) and Qi Zhang 
 
 
