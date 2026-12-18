@@ -35,6 +35,8 @@ I am a Ph.D. student at Zhejiang University, advised by Prof. [Wenyu Zhou](https
 
 - Multi-Factor Asset Pricing via Model-Averaging [[Link](https://www.jianguoyun.com/p/DbF1rJUQ0KLMDRjXyaQGIAA)], with [Moyu Liao](https://liaomoyu.weebly.com/) and [Wenyu Zhou](https://person.zju.edu.cn/wenyuzhou). Forthcoming in ***Journal of Financial Econometrics***. [[pdf]](/paper/Modeling_Averaging_Multi_Factor_Models.pdf)
 
+- Exact GRS Inference with Redundant Test Assets, with [Wenyu Zhou](https://person.zju.edu.cn/wenyuzhou) and Shu Chen. Forthcoming in ***Economics Letters***.
+
 # 📝 Working Papers
 
 - Benign Overfitting in Conditional Factor Models, with Qiuhua Xu and Wenyu Zhou. Under Review at ***Journal of Econometrics***.
@@ -47,9 +49,6 @@ I am a Ph.D. student at Zhejiang University, advised by Prof. [Wenyu Zhou](https
 
 
 - The Performance of Quantitative Hedge Funds in China, with Wenli Huang, Yian Wang and [Wenyu Zhou](https://person.zju.edu.cn/wenyuzhou). Revise and Resubmit at ***Journal of Empirical Finance***.
-
-
-- Exact GRS Inference with Redundant Test Assets, with [Wenyu Zhou](https://person.zju.edu.cn/wenyuzhou) and Shu Chen. Revise and Resubmit at ***Economics Letters***.
 
 
 - 谁在创造Alpha？中国A股市场不同类型基金的绩效分化研究, 合作者: [高明](http://scholar.pku.edu.cn/gao),周闻宇,高栋. *资本市场研究* 返修中.
