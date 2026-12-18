@@ -21,7 +21,7 @@ I am a Ph.D. student at Zhejiang University, advised by Prof. [Wenyu Zhou](https
 
 # 🏫 Educations
 - *2026.10 - present*, Visiting Student, The Chinese University of Hong Kong, Econometric Theory.
-- *2024.05 - present*, Ph.D. Student and Pre-doc, Zhejiang University, Econometrics Theory, Asset Pricing.
+- *2025.9 - present*, Ph.D. Student, Zhejiang University, Econometrics Theory, Asset Pricing.
 - *2022.08 - 2024.06*, M.S.  Southern University of Science and Technology, Probability Limitation Theory and Statistics.
 - *2018.08 - 2022.06*, B.S.  Southwestern University of Finance and Economics, Finance and AI.
 
